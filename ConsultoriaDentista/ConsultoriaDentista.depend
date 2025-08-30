@@ -1,0 +1,119 @@
+# depslib dependency file v1.0
+1726709310 source:c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\menu.c
+	<stdio.h>
+	"menu.h"
+
+1726709328 c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\menu.h
+
+1728241298 source:c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\paciente.c
+	<stdio.h>
+	<stdlib.h>
+	"paciente.h"
+
+1728241298 source:c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\consultorio.c
+	<stdio.h>
+	<stdlib.h>
+	"menu.h"
+	"paciente.h"
+	"estadisticas.h"
+	"pila.h"
+
+1728243439 c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\paciente.h
+
+1728241298 source:c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\estadisticas.c
+	"estadisticas.h"
+	<stdio.h>
+
+1728247335 c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\estadisticas.h
+	"paciente.h"
+
+1728247335 c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\pila.h
+
+1728241440 source:c:\users\razge\onedrive - universidad nacional aut”noma de m…xico\documentos\consultoriadentista\pila.c
+	<stdio.h>
+	<stdlib.h>
+	"pila.h"
+
+1746739756 source:c:\documentos\consultoriadentista\consultorio.c
+	<stdio.h>
+	<stdlib.h>
+	"menu.h"
+	"paciente.h"
+	"estadisticas.h"
+	"pila.h"
+
+1726709328 c:\documentos\consultoriadentista\menu.h
+
+1746739810 c:\documentos\consultoriadentista\paciente.h
+
+1728247335 c:\documentos\consultoriadentista\estadisticas.h
+	"paciente.h"
+
+1728247335 c:\documentos\consultoriadentista\pila.h
+
+1728241298 source:c:\documentos\consultoriadentista\estadisticas.c
+	"estadisticas.h"
+	<stdio.h>
+
+1726709310 source:c:\documentos\consultoriadentista\menu.c
+	<stdio.h>
+	"menu.h"
+
+1728241298 source:c:\documentos\consultoriadentista\paciente.c
+	<stdio.h>
+	<stdlib.h>
+	"paciente.h"
+
+1728241440 source:c:\documentos\consultoriadentista\pila.c
+	<stdio.h>
+	<stdlib.h>
+	"pila.h"
+
+1747322414 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\consultorio.c
+	<stdio.h>
+	<stdlib.h>
+	"menu.h"
+	"paciente.h"
+	"estadisticas.h"
+	"pila.h"
+	"lista.h"
+
+1746941943 c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\menu.h
+
+1747322854 c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\paciente.h
+
+1728247335 c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\estadisticas.h
+	"paciente.h"
+
+1747190987 c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\pila.h
+	"paciente.h"
+
+1747336111 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\estadisticas.c
+	"estadisticas.h"
+	<stdio.h>
+
+1726709310 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\menu.c
+	<stdio.h>
+	"menu.h"
+
+1747322854 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\paciente.c
+	<stdio.h>
+	<stdlib.h>
+	"paciente.h"
+
+1747322001 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\pila.c
+	<stdio.h>
+	<stdlib.h>
+	"pila.h"
+
+1747193673 c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\lista.h
+	"paciente.h"
+
+1747194515 source:c:\documentos\universidad-semestres\segundo semestre(2.0)\consultoriadentista\lista.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	"paciente.h"
+	"lista.h"
+
